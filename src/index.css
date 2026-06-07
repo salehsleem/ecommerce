@@ -1,0 +1,37 @@
+.footer {
+    background-color: #eee;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+    /* overflow-y: hidden; */
+}
+
+.cartContainer {}
+
+/* لعنصر معين مثل div */
+.cartContainer {
+    overflow: hidden;
+}
+
+/* أو لإخفاء scrollbar فقط مع الحفاظ على التمرير */
+.cartContainer {
+    overflow: auto;
+    scrollbar-width: none;
+    /* لفايرفوكس */
+    -ms-overflow-style: none;
+    /* IE و Edge */
+}
+
+/* للكروم وسفاري */
+.cartContainer::-webkit-scrollbar {
+    display: none;
+}

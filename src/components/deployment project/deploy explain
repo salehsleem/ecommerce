@@ -1,0 +1,23 @@
+deployment project
+
+1- hosting حجز
+
+2-bulid 
+bulid all css and js files in one file css and js and link them
+
+webpack bundler => command in terminal => npm run bulid
+
+the bulid folder is ready to be deployed
+
+*** any changes in your project must be run bulid from first
+
+دا لما نكون شاغلين على ال بروجكت لينا
+clint side => /    ./    الاتنين من نفس المسار اللى انا واقف فيه            
+createBrowserRouter => clint side
+
+
+دا لما نرفع البروجكت على سرفر
+server side => لازم نغير كل / نبدلها ل /. لان السرفر بيشتغل مع /. فقط
+نغيرها عن طريق ان احنا نضيف proberty called homepag in package.json
+createHashRouter => server side
+
