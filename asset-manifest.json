@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/ecommerce/static/css/main.45677e3b.css",
+    "main.js": "/ecommerce/static/js/main.81f4d6d5.js",
+    "static/js/787.dcc73137.chunk.js": "/ecommerce/static/js/787.dcc73137.chunk.js",
+    "static/media/fa-solid-900.ttf": "/ecommerce/static/media/fa-solid-900.4a2cd718d7031b732e76.ttf",
+    "static/media/fa-brands-400.ttf": "/ecommerce/static/media/fa-brands-400.150de8eaa454d669c405.ttf",
+    "static/media/pexels-photo-92633.jpeg": "/ecommerce/static/media/pexels-photo-92633.0a6100db646345bbe438.jpeg",
+    "static/media/fa-solid-900.woff2": "/ecommerce/static/media/fa-solid-900.bb975c966c37455a1bc3.woff2",
+    "static/media/fa-brands-400.woff2": "/ecommerce/static/media/fa-brands-400.e033a13ee751afc1860c.woff2",
+    "static/media/pexels-photo-103305.jpeg": "/ecommerce/static/media/pexels-photo-103305.2b4f40e94e184629885d.jpeg",
+    "static/media/fa-regular-400.ttf": "/ecommerce/static/media/fa-regular-400.d87474231f4192884802.ttf",
+    "static/media/fa-regular-400.woff2": "/ecommerce/static/media/fa-regular-400.3223dc79c1adee56370b.woff2",
+    "static/media/23-320x391.jpg": "/ecommerce/static/media/23-320x391.6d19834b670b27b84fe7.jpg",
+    "static/media/fa-v4compatibility.ttf": "/ecommerce/static/media/fa-v4compatibility.0e3a648be390bd8cb094.ttf",
+    "static/media/fa-v4compatibility.woff2": "/ecommerce/static/media/fa-v4compatibility.68577e40f3e70067b5da.woff2",
+    "static/media/slick.svg": "/ecommerce/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/ecommerce/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/ecommerce/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/ecommerce/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/ecommerce/index.html",
+    "main.45677e3b.css.map": "/ecommerce/static/css/main.45677e3b.css.map",
+    "main.81f4d6d5.js.map": "/ecommerce/static/js/main.81f4d6d5.js.map",
+    "787.dcc73137.chunk.js.map": "/ecommerce/static/js/787.dcc73137.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.45677e3b.css",
+    "static/js/main.81f4d6d5.js"
+  ]
+}
